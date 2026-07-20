@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>横版跳跃闯关游戏</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <canvas id="game" width="1280" height="720"></canvas>
+
+    <div class="hud">
+      <div class="topbar">
+        <div class="panel">
+          <div class="title">横版跳跃闯关</div>
+          <div class="stats">
+            <div>分数：<span id="score">0</span></div>
+            <div>金币：<span id="coins">0</span></div>
+            <div>关卡：<span id="stage">1</span></div>
+            <div>生命：<span id="hp" class="hearts">♥♥♥</span></div>
+            <div>最高分：<span id="best">0</span></div>
+          </div>
+        </div>
+        <div class="panel hint">
+          空格 / 点击 / 触屏跳跃，支持二段跳，吃金币加分，撞到障碍会掉血。
+          <br />
+          受伤后会短暂无敌，按 `R` 重开，按 `M` 静音。
+        </div>
+      </div>
+
+      <div id="stageBanner" class="banner hidden"></div>
+
+      <div class="center" id="overlay">
+        <div class="message">
+          <h1 id="overlayTitle">横版跳跃闯关</h1>
+          <p id="overlayText">三阶段版本已就绪：前期练习节奏，中期障碍变密，后期速度更快。支持二段跳、掉血和短暂无敌。</p>
+          <div class="actions">
+            <button id="primaryAction" type="button">开始游戏</button>
+          </div>
+          <div class="subhint">按空格也可以开始或跳跃</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
